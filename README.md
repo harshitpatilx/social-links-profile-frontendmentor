@@ -39,5 +39,5 @@ Users should be able to:
 
 ## Author
 
-- Website - [Harshit](https://harshitpatilx.github.io)
+- Website - [Github Pages](https://harshitpatilx.github.io)
 - Frontend Mentor - [@harshitpatilx](https://www.frontendmentor.io/profile/harshitpatilx)
